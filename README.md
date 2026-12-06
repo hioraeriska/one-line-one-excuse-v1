@@ -1,8 +1,8 @@
 # One Line, One Excuse
 
-[![One Line, One Excuse](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000)
-[![Rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/hioraeriska/one-line-one-excuse-v1/rank.svg)](https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000)
-[![Reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/hioraeriska/one-line-one-excuse-v1/reward.svg)](https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000)
+[![One Line, One Excuse](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![Rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/hioraeriska/one-line-one-excuse-v1/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![Reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/hioraeriska/one-line-one-excuse-v1/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
 
 One funny sentence giving an excuse for why a game studio delayed its biggest game yet again — entry for the make.fun bounty **One Line, One Excuse** (sponsor: gendhis).
 
